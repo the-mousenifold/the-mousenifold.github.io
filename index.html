@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Mousenifold</title>
+    <meta name="description" content="Lyrics for The Mousenifold. Sing along.">
+    <meta name="theme-color" content="#08080d">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;800&family=Space+Grotesk:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="topbar">
+        <a href="#top" class="brand">THE MOUSENIFOLD</a>
+        <a href="#setlist" class="topbar-link">SETLIST</a>
+    </nav>
+
+    <header id="top" class="hero">
+        <canvas id="manifold" aria-hidden="true"></canvas>
+        <div class="hero-inner">
+            <p class="kicker">EST. 2026, IN A LOW DIMENSIONAL SUBSPACE</p>
+            <h1>The<br><span class="accent">Mousenifold</span></h1>
+            <p class="tagline">Low dimensional songs for high dimensional mice. Sing along.</p>
+            <a href="#setlist" class="button">GET THE LYRICS</a>
+        </div>
+    </header>
+
+    <main>
+        <section id="setlist" class="setlist">
+            <h2 class="section-kicker">Tonight's trajectory</h2>
+            <h3 class="section-title">SETLIST</h3>
+            <ol id="setlist-items"></ol>
+        </section>
+
+        <section id="lyrics" class="lyrics"></section>
+    </main>
+
+    <footer class="footer">
+        <p class="footer-brand">THE MOUSENIFOLD</p>
+        <p class="footer-small">&copy; 2026 The Mousenifold.<br>Hosted on GitHub Pages. No mice were harmed.</p>
+    </footer>
+
+    <script src="songs.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

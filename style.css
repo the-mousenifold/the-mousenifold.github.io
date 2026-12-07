@@ -1,0 +1,215 @@
+:root {
+    --bg: #08080d;
+    --panel: #11111a;
+    --text: #f2f2f7;
+    --muted: #a3a3b8;
+    --faint: #5d5d73;
+    --lime: #c4ff4d;
+    --lilac: #a593ff;
+    --line: rgba(165, 147, 255, 0.28);
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; scroll-padding-top: 4.5rem; }
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Space Grotesk", system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+}
+
+::selection { background: var(--lime); color: #000; }
+
+a { color: inherit; }
+
+/* Top bar */
+.topbar {
+    position: fixed;
+    inset: 0 0 auto 0;
+    z-index: 10;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 3.75rem;
+    padding: 0 1.25rem;
+    background: rgba(8, 8, 13, 0.8);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    font-family: "Space Mono", monospace;
+}
+.brand { font-weight: 700; text-decoration: none; letter-spacing: -0.02em; }
+.topbar-link { font-size: 0.85rem; text-decoration: none; color: var(--lime); }
+.topbar-link:hover, .brand:hover { color: var(--lilac); }
+
+/* Hero */
+.hero {
+    position: relative;
+    min-height: 100svh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    padding: 5rem 1.25rem 3rem;
+}
+#manifold {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+}
+.hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse at center, rgba(8, 8, 13, 0.15) 0%, rgba(8, 8, 13, 0.75) 80%);
+    pointer-events: none;
+}
+.hero-inner {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+    max-width: 60rem;
+}
+.kicker {
+    font-family: "Space Mono", monospace;
+    color: var(--lime);
+    letter-spacing: 0.18em;
+    font-size: 0.75rem;
+    margin: 0 0 1.25rem;
+}
+.hero h1 {
+    font-family: "Unbounded", sans-serif;
+    font-weight: 800;
+    text-transform: uppercase;
+    font-size: clamp(1.9rem, 8.6vw, 6.5rem);
+    line-height: 0.95;
+    letter-spacing: -0.03em;
+    margin: 0 0 1.5rem;
+}
+.accent {
+    background: linear-gradient(90deg, var(--lime), #ffffff 50%, var(--lilac));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+.tagline {
+    color: #d0d0de;
+    font-size: clamp(1.05rem, 2.6vw, 1.4rem);
+    margin: 0 auto 2.5rem;
+    max-width: 34rem;
+}
+.button {
+    display: inline-block;
+    padding: 1rem 2rem;
+    background: var(--text);
+    color: #000;
+    font-family: "Space Mono", monospace;
+    font-weight: 700;
+    text-decoration: none;
+    border: 2px solid var(--text);
+    box-shadow: 4px 4px 0 var(--lilac);
+    transition: background 0.15s, color 0.15s, transform 0.15s;
+}
+.button:hover { background: var(--lime); border-color: var(--lime); transform: translate(-2px, -2px); }
+
+/* Sections */
+main { max-width: 48rem; margin: 0 auto; padding: 0 1.25rem; }
+
+.section-kicker {
+    font-family: "Space Mono", monospace;
+    color: var(--lime);
+    font-size: 0.85rem;
+    font-weight: 400;
+    margin: 0 0 0.4rem;
+}
+.section-title {
+    font-family: "Unbounded", sans-serif;
+    font-weight: 800;
+    font-size: clamp(2rem, 7vw, 3rem);
+    margin: 0 0 2rem;
+}
+
+/* Setlist */
+.setlist { padding: 5rem 0 3rem; border-top: 1px solid rgba(255, 255, 255, 0.08); }
+.setlist ol { list-style: none; margin: 0; padding: 0; }
+.setlist li a {
+    display: flex;
+    gap: 1rem;
+    align-items: baseline;
+    padding: 1rem 0.25rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    text-decoration: none;
+    font-size: 1.25rem;
+    font-weight: 500;
+    transition: color 0.15s, padding 0.15s;
+}
+.setlist li a:hover { color: var(--lime); padding-left: 0.75rem; }
+.setlist .num { font-family: "Space Mono", monospace; color: var(--lilac); font-size: 0.95rem; }
+
+/* Songs */
+.song { padding: 3.5rem 0 2rem; }
+.song-head {
+    display: flex;
+    gap: 1rem;
+    align-items: baseline;
+    padding-bottom: 1rem;
+    margin-bottom: 0.75rem;
+    border-bottom: 2px solid var(--line);
+}
+.song-head .num { font-family: "Space Mono", monospace; color: var(--lime); font-size: 1.15rem; }
+.song-head h4 {
+    font-family: "Unbounded", sans-serif;
+    font-weight: 500;
+    text-transform: uppercase;
+    font-size: clamp(1.4rem, 5vw, 2.1rem);
+    line-height: 1.15;
+    margin: 0;
+}
+.song-note { color: var(--muted); font-style: italic; margin: 0 0 1.5rem; }
+
+.stanza {
+    margin: 2rem 0;
+    padding-left: 1.25rem;
+    border-left: 1px solid var(--line);
+    font-size: clamp(1.1rem, 3.4vw, 1.25rem);
+    line-height: 1.6;
+}
+.stanza .label {
+    display: block;
+    font-family: "Space Mono", monospace;
+    font-size: 0.8rem;
+    color: var(--lilac);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-bottom: 0.35rem;
+}
+.stanza .line { display: block; }
+.stanza .backing { color: var(--muted); font-style: italic; }
+.stanza.chorus { border-left-color: var(--lime); }
+.stanza.chorus .label { color: var(--lime); }
+
+.back {
+    display: inline-block;
+    margin-top: 0.5rem;
+    font-family: "Space Mono", monospace;
+    font-size: 0.8rem;
+    color: var(--faint);
+    text-decoration: none;
+}
+.back:hover { color: var(--lime); }
+
+/* Footer */
+.footer {
+    margin-top: 4rem;
+    padding: 3.5rem 1.25rem;
+    text-align: center;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    background: linear-gradient(to bottom, var(--bg), var(--panel));
+}
+.footer-brand { font-family: "Space Mono", monospace; font-weight: 700; font-size: 1.25rem; margin: 0 0 1rem; }
+.footer-small { font-family: "Space Mono", monospace; font-size: 0.75rem; color: var(--faint); margin: 0; line-height: 1.6; }
