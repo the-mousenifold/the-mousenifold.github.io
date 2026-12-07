@@ -12,6 +12,11 @@ Each song is a block like this:
   {
     title: "Song title",
     note: "",
+    story: `
+The background story. It is hidden behind a "Context" button under the title.
+
+Leave an empty line between paragraphs.
+`,
     lyrics: `
 (Verse 1)
 First line
@@ -23,10 +28,12 @@ Chorus line
   },
 ```
 
+* `note` is an optional one liner under the title, like "to the tune of ...". Leave it as `""` if not needed.
+* `story` is optional. Leave it empty (two backticks with nothing between) and no Context button is shown.
 * Leave an empty line between verses and choruses.
 * A line in brackets at the start of a block, like `(Chorus)`, becomes its label. Blocks labelled as a chorus get a different colour.
 * A whole line in brackets anywhere else, like `(Shaaahd)`, is shown as a backing vocal.
-* Do not use the backtick character inside the lyrics.
+* Do not use the backtick character inside the story or the lyrics.
 * Songs appear in the same order as in the file.
 
 ## Files

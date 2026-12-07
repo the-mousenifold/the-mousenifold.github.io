@@ -223,7 +223,64 @@ main { max-width: 48rem; margin: 0 auto; padding: 0 1.25rem; }
     line-height: 1.15;
     margin: 0;
 }
-.song-note { color: var(--muted); font-style: italic; margin: 0 0 1.5rem; }
+.song-note { color: var(--muted); font-style: italic; margin: 0 0 1rem; }
+
+/* Context button and background story */
+.context { margin: 0.25rem 0 0.5rem; }
+.context summary {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 0.95rem 0.5rem 0.55rem;
+    min-height: 2.5rem;
+    border: 1px solid var(--lilac);
+    border-radius: 999px;
+    color: var(--lilac);
+    font-family: "Space Mono", monospace;
+    font-size: 0.85rem;
+    cursor: pointer;
+    list-style: none;
+    user-select: none;
+    -webkit-tap-highlight-color: transparent;
+    transition: background 0.15s, color 0.15s;
+}
+.context summary::-webkit-details-marker { display: none; }
+.context summary::after { content: "+"; font-weight: 700; margin-left: 0.15rem; }
+.context[open] summary::after { content: "\2212"; }
+.context summary:hover,
+.context[open] summary { background: var(--lilac); color: #0b0b12; }
+.context summary:focus-visible { outline: 2px solid var(--lime); outline-offset: 3px; }
+.context-icon {
+    display: inline-grid;
+    place-items: center;
+    width: 1.5rem;
+    height: 1.5rem;
+    border-radius: 50%;
+    background: var(--lilac);
+    color: var(--bg);
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-weight: 700;
+    font-size: 0.9rem;
+}
+.context[open] .context-icon,
+.context summary:hover .context-icon { background: var(--bg); color: var(--lilac); }
+.context-body {
+    margin-top: 0.85rem;
+    padding: 1rem 1.1rem;
+    background: var(--panel);
+    border: 1px solid rgba(165, 147, 255, 0.25);
+    border-radius: 10px;
+    color: #d6d6e4;
+    font-size: 1rem;
+    line-height: 1.6;
+    animation: fade-up 0.3s ease-out;
+}
+.context-body p { margin: 0 0 0.75rem; }
+.context-body p:last-child { margin-bottom: 0; }
+@media (prefers-reduced-motion: reduce) {
+    .context-body { animation: none; }
+}
 
 .stanza {
     margin: 2rem 0;

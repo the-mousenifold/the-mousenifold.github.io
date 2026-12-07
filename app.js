@@ -51,6 +51,23 @@
             article.appendChild(head);
             if (song.note) article.appendChild(el("p", "song-note", song.note));
 
+            // Optional background story, folded away behind a Context button
+            var story = String(song.story || "").trim();
+            if (story) {
+                var details = el("details", "context");
+                var summary = el("summary");
+                summary.appendChild(el("span", "context-icon", "i"));
+                summary.appendChild(el("span", "context-label", "Context"));
+                details.appendChild(summary);
+                var body = el("div", "context-body");
+                story.split(/\n\s*\n/).forEach(function (para) {
+                    var text = para.split("\n").map(function (l) { return l.trim(); }).join(" ").trim();
+                    if (text) body.appendChild(el("p", "", text));
+                });
+                details.appendChild(body);
+                article.appendChild(details);
+            }
+
             var blocks = String(song.lyrics || "").trim().split(/\n\s*\n/);
             blocks.forEach(function (block) {
                 var lines = block.split("\n").map(function (l) { return l.trim(); }).filter(Boolean);
