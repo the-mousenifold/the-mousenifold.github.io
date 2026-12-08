@@ -246,14 +246,63 @@ there's total collapse of the training
 `,
   },
   {
-    title: "Song four",
-    note: "",
+    title: "Neuron That Was Pruned Too Soon",
+    note: "To the tune of Somebody That I Used to Know by Gotye",
     story: `
-The background story for this song goes here.
+This song was actually really fun to write because it really could have gone in two completely different directions: this cortical optimisation path, or a much darker schizophrenia path.
+
+I didn't even know that schizophrenia is linked to excessive synaptic pruning during adolescence (particularly in the prefrontal cortex) until I started researching "can a neuron be pruned too soon?". A neuron can indeed be pruned too soon and I'm sure we can all identify with the poor bastard being tagged by complement proteins, ready to be removed. We have all been there. And it's okay.
 `,
+    images: [
+      {
+        src: "images/synaptic-pruning.webp",
+        caption: "From birth to about two years old the brain makes far more synapses than it needs. After that it prunes away the ones that are not used.",
+      },
+    ],
     lyrics: `
-(Verse 1)
-Paste the lyrics here
+[Verse 1]
+Now and then I think of when we wired together
+Like when the growth factors made us feel so high
+Told myself that we would fit so right
+We're just an axon and a dendrite
+but that was when I thought there's space for all the branching
+
+You can get addicted to a certain kind of pathway
+"Use it or lose it," in the end is always the end
+So when we found that we were in excess
+Well, you said that's inefficient
+But I'll admit that I was glad we're optimising
+
+[Chorus]
+But you didn't have to cut me off!
+Let the microglia eat the synapse like it's nothing
+And I don't even need your charge
+But you treat me like I'm static and that feels so rough
+No, you didn't have to shrink so low
+Have the proteins come to tag me and prepare me for removal
+I guess the apoptosis is through
+Now I'm just a neuron that was pruned too soon
+A neuron
+that was pruned too soon
+Now I'm just a neuron that was pruned too soon
+
+[The optimised network's perspective]
+Now and then I think of all the cortex noise you added
+Part of me believing that the signal was way too weak
+But I don't wanna wire that way
+Wasting energy on your spike trains
+I told you it's potentiate or prune
+But I wouldn't catch you hung up on a neuron that was pruned too soon!!
+
+[Chorus]
+But you didn't have to cut me off!
+Let the microglia eat the synapse like it's nothing
+And I don't even need your charge
+But you treat me like I'm static and that feels so rough
+No, you didn't have to shrink so low
+Have the proteins come to tag me and prepare me for removal
+I guess the apoptosis is through
+Now I'm just a neuron that was pruned too soon
 `,
   },
   {
