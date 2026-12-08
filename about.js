@@ -10,10 +10,15 @@
 // With no memes listed, a "memes incoming" box is shown instead.
 
 const ABOUT = `
-Write about the band here: who we are, manifolds, mice, and everything in between.
+Man, woman, manifesting, mango, romance, bad romance by lady gaga. Have you ever stopped to think. What does it all mean? What do all these words have in common?
 
-Leave an empty line between paragraphs. Links work the same way as in the song stories.
+We have stopped. And we believe "man" is just short for "manifold". Human(ifold)kind has forgotten their roots, and it's important to remember: everything is a manifold. Sure, there are infinite possible states. Sure, entropy must be maximised. But at the end of a tiring day, looking at mice and men, you just want to go back to your usual set of finite states. It's just the human(ifold)condition. Embrace it.
 `;
 
 const MEMES = [
+  { src: "memes/eigenvalued.webp", caption: "#eigenvalued" },
+  { src: "memes/feelings-of-power.webp", caption: "#power #eigenvalues" },
+  { src: "memes/diagonalizable.webp", caption: "#diagonalizable #healing" },
+  { src: "memes/stop-doing-topology.webp", caption: "#topology #absolutefools" },
+  { src: "memes/everywhere-manifolds.webp", caption: "#manifolds #everywhere" },
 ];
