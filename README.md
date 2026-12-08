@@ -39,10 +39,19 @@ Chorus line
 * Do not use the backtick character inside the story or the lyrics.
 * Songs appear in the same order as in the file.
 
+## Who are we and the meme wall
+
+The Ontological Noise section at the end of the page comes from `about.js`:
+
+* `ABOUT` is the text about the band. Empty line between paragraphs, links as `[words](https://address)`.
+* `MEMES` is the meme wall. Upload the picture into the `memes` folder, then add a line like `{ src: "memes/my-meme.jpg", caption: "#relatable" },`. Tapping a meme opens it full size.
+
 ## Files
 
 * `index.html`: the page
 * `songs.js`: the lyrics
+* `about.js`: the who are we text and the memes
+* `memes/`: the meme pictures
 * `app.js`: builds the setlist and lyrics, draws the manifold
 * `style.css`: the look
 * `images/`: pictures for the Context panels

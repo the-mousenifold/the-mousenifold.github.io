@@ -43,7 +43,15 @@ a { color: inherit; }
     font-family: "Space Mono", monospace;
 }
 .brand { font-weight: 700; text-decoration: none; letter-spacing: -0.02em; }
-.topbar-link { font-size: 0.85rem; text-decoration: none; color: var(--lime); }
+.topbar-links { display: flex; gap: 1.1rem; }
+.topbar-link { font-size: 0.85rem; text-decoration: none; color: var(--lime); white-space: nowrap; }
+.topbar-link-alt { color: var(--lilac); }
+@media (max-width: 400px) {
+    .topbar { padding: 0 1rem; }
+    .brand { font-size: 0.9rem; }
+    .topbar-links { gap: 0.8rem; }
+    .topbar-link { font-size: 0.75rem; }
+}
 .topbar-link:hover, .brand:hover { color: var(--lilac); }
 
 /* Hero */
@@ -124,6 +132,20 @@ a { color: inherit; }
 .intro-3 { animation-delay: 0.9s; }
 .intro-4 { animation-delay: 1.1s; }
 .intro-5 { animation-delay: 1.3s; }
+.intro-6 { animation-delay: 1.5s; }
+
+.hero-secondary {
+    display: inline-block;
+    margin-top: 1.25rem;
+    padding: 0.35rem 0;
+    font-family: "Space Mono", monospace;
+    font-size: 0.8rem;
+    color: var(--lilac);
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+.hero-secondary:hover { color: var(--lime); }
+.intro-6 { margin: 0; }
 @media (prefers-reduced-motion: reduce) {
     .intro, .intro-1 { animation: none; opacity: 1; }
 }
@@ -338,6 +360,63 @@ main { max-width: 48rem; margin: 0 auto; padding: 0 1.25rem; }
     text-decoration: none;
 }
 .back:hover { color: var(--lime); }
+
+/* Ontological Noise: who are we, and the meme wall */
+.noise {
+    margin-top: 3rem;
+    padding: 5rem 0 1rem;
+    border-top: 1px solid var(--lilac);
+}
+.about {
+    font-size: 1.1rem;
+    line-height: 1.65;
+    color: #d6d6e4;
+    margin-bottom: 2.5rem;
+}
+.about p { margin: 0 0 1rem; }
+.about a { color: var(--lime); text-underline-offset: 3px; }
+.about a:hover { color: #ffffff; }
+
+.memes {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+}
+@media (min-width: 640px) {
+    .memes { grid-template-columns: 1fr 1fr; }
+}
+.meme {
+    margin: 0;
+    padding: 0.5rem;
+    background: var(--panel);
+    border: 2px solid transparent;
+    transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s;
+}
+.meme:nth-child(odd) { transform: rotate(-1deg); }
+.meme:nth-child(even) { transform: rotate(1deg); }
+.meme:hover {
+    transform: rotate(2deg) scale(1.02);
+    border-color: var(--lime);
+    box-shadow: 5px 5px 0 var(--lilac);
+}
+.meme a { display: block; }
+.meme img { display: block; width: 100%; height: auto; }
+.meme figcaption {
+    padding: 0.6rem 0.25rem 0.15rem;
+    font-family: "Space Mono", monospace;
+    font-size: 0.75rem;
+    color: var(--lime);
+}
+.memes-empty {
+    padding: 2rem 1.5rem;
+    border: 1px dashed #3a3a50;
+    border-radius: 12px;
+    text-align: center;
+    font-family: "Space Mono", monospace;
+    color: var(--muted);
+}
+.memes-empty p { margin: 0; }
+.memes-empty-small { font-size: 0.8rem; color: var(--faint); margin-top: 0.4rem !important; }
 
 /* Footer */
 .footer {

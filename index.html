@@ -15,7 +15,10 @@
 
     <nav class="topbar">
         <a href="#top" class="brand">THE MOUSENIFOLD</a>
-        <a href="#setlist" class="topbar-link">SETLIST</a>
+        <div class="topbar-links">
+            <a href="#setlist" class="topbar-link">SETLIST</a>
+            <a href="#noise" class="topbar-link topbar-link-alt">WHO ARE WE</a>
+        </div>
     </nav>
 
     <header id="top" class="hero">
@@ -30,6 +33,7 @@
             <h1 class="intro intro-3">The<br><span class="accent">Mousenifold</span></h1>
             <p class="tagline intro intro-4">The world stopped talking about Eigenvalues. We are here to change that. Join us in our mission and sing along!</p>
             <a href="#setlist" class="button intro intro-5">GET THE LYRICS</a>
+            <p class="intro intro-6"><a href="#noise" class="hero-secondary">Who are we and what is our purpose?</a></p>
         </div>
     </header>
 
@@ -41,6 +45,13 @@
         </section>
 
         <section id="lyrics" class="lyrics"></section>
+
+        <section id="noise" class="noise">
+            <h2 class="section-kicker">Who are we and what is our purpose?</h2>
+            <h3 class="section-title">ONTOLOGICAL NOISE</h3>
+            <div id="about-text" class="about"></div>
+            <div id="memes" class="memes"></div>
+        </section>
     </main>
 
     <footer class="footer">
@@ -49,6 +60,7 @@
     </footer>
 
     <script src="songs.js"></script>
+    <script src="about.js"></script>
     <script src="app.js"></script>
 </body>
 </html>

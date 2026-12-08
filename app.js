@@ -245,6 +245,45 @@
         requestAnimationFrame(loop);
     }
 
+    // ---------- Ontological Noise: about text and memes (from about.js) ----------
+    function renderNoise() {
+        var aboutBox = document.getElementById("about-text");
+        var memeBox = document.getElementById("memes");
+        if (!aboutBox || !memeBox) return;
+
+        var about = (typeof ABOUT === "string") ? ABOUT.trim() : "";
+        about.split(/\n\s*\n/).forEach(function (para) {
+            var text = para.split("\n").map(function (l) { return l.trim(); }).join(" ").trim();
+            if (text) aboutBox.appendChild(paragraphWithLinks(text));
+        });
+
+        var memes = (typeof MEMES !== "undefined" && Array.isArray(MEMES))
+            ? MEMES.filter(function (m) { return m && m.src; }) : [];
+        if (!memes.length) {
+            var empty = el("div", "memes-empty");
+            empty.appendChild(el("p", "", "Memes incoming."));
+            empty.appendChild(el("p", "memes-empty-small", "The noise is still being sampled."));
+            memeBox.appendChild(empty);
+            return;
+        }
+        memes.forEach(function (m) {
+            var card = el("figure", "meme");
+            var link = el("a");
+            link.href = m.src;
+            link.target = "_blank";
+            link.rel = "noopener";
+            var img = el("img");
+            img.src = m.src;
+            img.alt = m.alt || m.caption || "Meme";
+            img.loading = "lazy";
+            link.appendChild(img);
+            card.appendChild(link);
+            if (m.caption) card.appendChild(el("figcaption", "", m.caption));
+            memeBox.appendChild(card);
+        });
+    }
+
     renderSongs();
+    renderNoise();
     startManifold();
 })();
