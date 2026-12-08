@@ -86,6 +86,9 @@
                 article.appendChild(details);
             }
 
+            // A block with no label continues the section above it, so the
+            // second half of a chorus keeps the chorus colour.
+            var inChorus = false;
             var blocks = String(song.lyrics || "").trim().split(/\n\s*\n/);
             blocks.forEach(function (block) {
                 var lines = block.split("\n").map(function (l) { return l.trim(); }).filter(Boolean);
@@ -94,8 +97,9 @@
                 if (isBracketed(lines[0])) {
                     var label = lines.shift().slice(1, -1);
                     stanza.appendChild(el("span", "label", label));
-                    if (/chorus/i.test(label)) stanza.classList.add("chorus");
+                    inChorus = /chorus/i.test(label);
                 }
+                if (inChorus) stanza.classList.add("chorus");
                 lines.forEach(function (line) {
                     stanza.appendChild(el("span", isBracketed(line) ? "line backing" : "line", line));
                 });

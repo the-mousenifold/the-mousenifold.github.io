@@ -80,17 +80,69 @@ Everybody. Look at these spike trains!
 `,
   },
   {
-    title: "Song two",
-    note: "",
+    title: "Amyloid Beta",
+    note: "To the tune of Zombie by The Cranberries",
     story: `
-The background story for this song goes here.
+This song was fun to write because if we think about it. Realistically. In our heads, in this very moment, proteins are actually misfolding. So it is technically accurate. Isn't that amusing and terrifying?
 `,
+    images: [
+      {
+        src: "images/amyloid-healthy-vs-alzheimers.webp",
+        caption: "In a healthy brain, tau protein keeps the microtubules inside neurons stable. In Alzheimer's disease, amyloid plaques build up around neurons, tau forms tangles, and the microtubules fall apart.",
+      },
+    ],
     lyrics: `
 (Verse 1)
-Paste the lyrics here
+Another chain is folding, brain in slow decaying
+In my mind you're not defined it feels disorientating
+But you see it's not me, it is my memory
+In my head, in my head, they are misfolding
+When the hydrogen bonds break the protein backbones
+In our heads, in our heads, they are misfolding
 
 (Chorus)
-Paste the chorus here
+In our heads, in our heads
+Amyloid Beta
+Amyloid Beta
+Amyloid Beta Beta Beta
+
+What's in our heads, in our heads
+Amyloid Beta
+Amyloid Beta
+Amyloid Beta Beta Beta
+
+(Verse 2)
+Another synapse lost, disease has overtaken
+When the plaques are slowly rising, they are aggregating
+It's the same old theme it's the APOE gene
+In our heads, in our heads, still misfolding
+When the hydrogen bonds break the protein backbones
+In our heads, in our heads, still misfolding
+
+(Chorus)
+In our heads, in our heads
+Amyloid Beta
+Amyloid Beta
+Amyloid Beta Beta Beta
+
+What's in our heads, in our heads
+Amyloid Beta
+Amyloid Beta
+Amyloid Beta Beta Beta
+
+(Bridge)
+Tau Tau Tau Tau Tau Tau Tau Taaaaaau Taaaaaau
+
+(Chorus)
+'Cause in our heads, in our heads
+Amyloid Beta
+Amyloid Beta
+Amyloid Beta Beta Beta
+
+What's in our heads, in our heads
+Amyloid Beta
+Amyloid Beta
+Amyloid Beta Beta Beta
 `,
   },
   {
