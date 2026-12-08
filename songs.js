@@ -20,7 +20,8 @@
 //
 // Rules for the lyrics:
 //   * Leave an empty line between verses, choruses, etc.
-//   * A line in brackets at the start of a block, like (Chorus), becomes its label.
+//   * A line in brackets at the start of a block, like (Chorus) or [Chorus], becomes its label.
+//   * A block with no label carries on the section above it.
 //   * A whole line in brackets anywhere else, like (Shaaahd), is shown as a backing vocal.
 //   * Do not use the backtick character ` inside the story or the lyrics.
 //
@@ -146,14 +147,102 @@ Amyloid Beta Beta Beta
 `,
   },
   {
-    title: "Song three",
-    note: "",
+    title: "Total Collapse of the Training",
+    note: "To the tune of Total Eclipse of the Heart by Bonnie Tyler",
     story: `
-The background story for this song goes here.
+Isn't it traumatic and heartbreaking when the model you spent so long to train, actually just overfitted the data? It memorised the problem and that's it, it's just as accurate as... I don't know, as accurate as me when I pretend I paid attention but actually I zoned out mid conversation and now I'm not really sure what we are even talking about, but you have been talking for so long that it would be SO rude if I asked you to repeat the whole thing so instead I cling hard to the last 2 words I heard before I realised that you were looking for my input. That.
+
+We will cover attention and its importance in another song. This song is about much more than that. Forget publish or perish. This is generalise or we both perish. And it's beautiful.
 `,
+    images: [
+      {
+        src: "images/grokking.webp",
+        caption: "Grokking: the model gets the training data right almost straight away, but only works out the general rule, and starts getting the test data right, tens of thousands of steps later.",
+      },
+    ],
     lyrics: `
-(Verse 1)
-Paste the lyrics here
+[Verse 1]
+TURN IT UP
+every now and then I get a little bit hopeful,
+when I check my training logs
+
+TURN IT UP
+every now and then I get a little less hopeful,
+cause the training loss just isn't enough
+
+TURN IT UP
+every now and then I get a little bit nervous,
+as my testing scores are flat
+
+TURN IT UP
+every now and then I get a little bit terrified,
+but then I see a jump in the graph...
+
+[Refrain]
+TURN IT UP, TRAIN MORE
+just a thousand steps, you memorise
+TURN IT UP, TRAIN MORE
+but a million more to generalise
+
+[Chorus]
+I need you to grok tonight (AND I NEED YOU)
+I need you to save my models
+With the deadline getting tight
+stop just memorising problems
+THE COMPUTE COSTS ARE GETTING TOO HIGH
+But the test scores are low
+together we can train until your test loss declines
+your test scores have been zero, but your train scores are fine
+You don't know what to do, overfitting every time
+you have tuned all those of weights, still you cannot divide
+
+need you to generalise
+
+real learning's gonna start tonight
+real learning's gonna start tonight
+
+[Post-chorus]
+once upon a time we were coding just fine
+now we watch our test loss flatline
+
+When model doesn't grok
+there's total collapse of the training
+
+for the longest time you only memorised lines
+finally you learned to divide
+
+When model doesn't grok
+there's total collapse of the training
+
+[Refrain]
+TURN IT UP, TRAIN MORE
+just a thousand steps, you memorise
+TURN IT UP, TRAIN MORE
+but a million more to generalise
+
+[Chorus]
+I need you to grok tonight (AND I NEED YOU)
+I need you to save my models
+With the deadline getting tight
+stop just memorising problems
+THE COMPUTE COSTS ARE GETTING TOO HIGH
+But the test scores are low
+together we can train until your test loss declines
+your test scores have been zero, but your train scores are fine
+You don't know what to do, overfitting every time
+you have tuned all those of weights, still you cannot divide
+
+need you to generalise
+
+real learning's gonna start tonight
+real learning's gonna start tonight
+
+[Post-chorus]
+once upon a time we were coding just fine
+now we watch our test loss flatline
+
+When model doesn't grok
+there's total collapse of the training
 `,
   },
   {

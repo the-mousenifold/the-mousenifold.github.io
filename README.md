@@ -33,7 +33,8 @@ Chorus line
 * `images` is optional: pictures shown in the Context panel under the story. Upload the picture into the `images` folder, then list it as `images: [ { src: "images/picture.jpg", caption: "What it shows" } ],`. Tapping a picture opens it full size.
 * A song with no story and no images gets no Context button.
 * Leave an empty line between verses and choruses.
-* A line in brackets at the start of a block, like `(Chorus)`, becomes its label. Blocks labelled as a chorus get a different colour.
+* A line in brackets at the start of a block, like `(Chorus)` or `[Chorus]`, becomes its label. Blocks labelled as a chorus get a different colour.
+* A block with no label carries on the section above it (so the second half of a chorus stays chorus coloured).
 * A whole line in brackets anywhere else, like `(Shaaahd)`, is shown as a backing vocal.
 * Do not use the backtick character inside the story or the lyrics.
 * Songs appear in the same order as in the file.

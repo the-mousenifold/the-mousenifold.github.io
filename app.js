@@ -15,10 +15,10 @@
         return node;
     }
 
-    // True only for a line that is one bracketed group, like "(Chorus)".
+    // True only for a line that is one bracketed group, like "(Chorus)" or "[Chorus]".
     // "(Count!) movin' on (Sort!)" is a normal sung line.
     function isBracketed(line) {
-        return /^\([^()]*\)$/.test(line);
+        return /^(\([^()]*\)|\[[^\[\]]*\])$/.test(line);
     }
 
     // ---------- Lyrics ----------
@@ -97,7 +97,7 @@
                 if (isBracketed(lines[0])) {
                     var label = lines.shift().slice(1, -1);
                     stanza.appendChild(el("span", "label", label));
-                    inChorus = /chorus/i.test(label);
+                    inChorus = /^chorus\b/i.test(label);
                 }
                 if (inChorus) stanza.classList.add("chorus");
                 lines.forEach(function (line) {
