@@ -42,6 +42,10 @@ const SONGS = [
         src: "images/neurons-types.svg",
         caption: "Some of them are bipolar, some of them are unipolar too: the main types of neurons.",
       },
+      {
+        src: "images/spike-train.webp",
+        caption: "Everybody, look at these spike trains! Each action potential in the membrane potential becomes one tick in the spike train.",
+      },
     ],
     lyrics: `
 (Chorus)
