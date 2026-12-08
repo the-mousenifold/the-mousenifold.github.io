@@ -17,8 +17,8 @@ We have stopped. And we believe "man" is just short for "manifold". Human(ifold)
 
 const MEMES = [
   { src: "memes/eigenvalued.webp", caption: "#eigenvalued" },
+  { src: "memes/everywhere-manifolds.webp", caption: "#manifolds #everywhere" },
   { src: "memes/feelings-of-power.webp", caption: "#power #eigenvalues" },
   { src: "memes/diagonalizable.webp", caption: "#diagonalizable #healing" },
   { src: "memes/stop-doing-topology.webp", caption: "#topology #absolutefools" },
-  { src: "memes/everywhere-manifolds.webp", caption: "#manifolds #everywhere" },
 ];
