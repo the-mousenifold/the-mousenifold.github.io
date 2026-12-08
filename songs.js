@@ -314,7 +314,7 @@ Now I'm just a neuron that was pruned too soon
     title: "LTP",
     note: "To the tune of Whenever, Wherever by Shakira",
     story: `
-Thank you Antonio for getting married and requesting that the guests learn your choreographed dance. Some of us can't dance, so there was a necessity to strengthen some synaptic weights through repetition. Which meant that the original song was played so many times that it became impossible not appreciating the mechanisms (allegedly) underlying learning and memory.
+Thank you Antonio for getting married and requesting that the guests learn your choreographed dance. Some of us can't dance (not me, I am an incredible dancer. Other people though.), so there was a necessity to strengthen some synaptic weights through repetition. Which meant that the original song was played so many times that it became impossible not appreciating the mechanisms (allegedly) underlying learning and memory.
 
 But the hippocampus is so much more than this, so make sure to stop our incredible bassist Doran, to ask him everything hippocampus.
 `,
