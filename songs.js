@@ -306,14 +306,96 @@ Now I'm just a neuron that was pruned too soon
 `,
   },
   {
-    title: "Song five",
-    note: "",
+    title: "LTP",
+    note: "To the tune of Whenever, Wherever by Shakira",
     story: `
-The background story for this song goes here.
+Thank you Antonio for getting married and requesting that the guests learn your choreographed dance. Some of us can't dance, so there was a necessity to strengthen some synaptic weights through repetition. Which meant that the original song was played so many times that it became impossible not appreciating the mechanisms (allegedly) underlying learning and memory.
+
+But the hippocampus is so much more than this, so make sure to stop our incredible bassist Doran, to ask him everything hippocampus.
 `,
+    images: [
+      {
+        src: "images/ltp-ampa-nmda.webp",
+        caption: "LTP at the synapse: glutamate opens AMPA receptors and sodium rushes in. That depolarisation knocks the magnesium block out of NMDA receptors, calcium gets in, and kinases (CaMKII, PKC) make the synapse stronger.",
+      },
+      {
+        src: "images/hippocampus-circuit.webp",
+        caption: "The hippocampus: signals run from the entorhinal cortex through the dentate gyrus, CA3 and CA1. For everything else, ask Doran.",
+      },
+    ],
     lyrics: `
-(Verse 1)
-Paste the lyrics here
+[Verse 1]
+Lucky that the signal's coming through so
+We can change the cell resistance
+Lucky that the glutamate is loose so
+That it can bridge synaptic distance
+Baby, when the channels open wide
+The sodium can come rushing in
+Depolarizing CA1 from inside
+That is how it all begins
+
+[Pre-chorus]
+AMPA NMDA
+AMPA NMDA
+can't you see
+It's LTP
+
+[Chorus]
+Whenever wherever two neurons fire together
+Neuron A and neuron B
+You get some LTP
+It's hebbian
+It's plastic
+This process is fantastic
+Neuron A and Neuron B
+Encoding memory
+
+[Verse 2]
+Lucky that the block begins to tumble
+Freeing up the pore's dimension
+Lucky that Magnesium is humble
+So that the Calcium gets attention
+Kinases wake up inside the cover
+To make it stronger when we need it
+these two cells are bound to one another
+And that's how hippocampus reads it
+
+[Pre-chorus]
+AMPA NMDA
+AMPA NMDA
+can't you see
+It's LTP
+
+[Chorus]
+Whenever wherever two neurons fire together
+Neuron A and neuron B
+You get some LTP
+It's hebbian
+It's plastic
+This process is fantastic
+Neuron A and Neuron B
+Encoding memory
+
+[Bridge]
+AMPA NMDA
+AMPA NMDA
+Feel it gain
+Synaptic weight
+
+AMPA and the NMDA
+Tell me one more time
+All this firing
+Leads to more wiring!!
+
+[Chorus]
+Whenever wherever two neurons fire together
+Neuron A and neuron B
+You get some LTP
+It's hebbian
+It's plastic
+This process is fantastic
+Neuron A and Neuron B
+Encoding memory
 `,
   },
   {
