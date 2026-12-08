@@ -29,7 +29,9 @@ Chorus line
 ```
 
 * `note` is an optional one liner under the title, like "to the tune of ...". Leave it as `""` if not needed.
-* `story` is optional. Leave it empty (two backticks with nothing between) and no Context button is shown.
+* `story` is optional. Leave it empty (two backticks with nothing between) and it is skipped.
+* `images` is optional: pictures shown in the Context panel under the story. Upload the picture into the `images` folder, then list it as `images: [ { src: "images/picture.jpg", caption: "What it shows" } ],`. Tapping a picture opens it full size.
+* A song with no story and no images gets no Context button.
 * Leave an empty line between verses and choruses.
 * A line in brackets at the start of a block, like `(Chorus)`, becomes its label. Blocks labelled as a chorus get a different colour.
 * A whole line in brackets anywhere else, like `(Shaaahd)`, is shown as a backing vocal.
@@ -42,3 +44,5 @@ Chorus line
 * `songs.js`: the lyrics
 * `app.js`: builds the setlist and lyrics, draws the manifold
 * `style.css`: the look
+* `images/`: pictures for the Context panels
+* `mousenifold.jpg`: the figure on the first screen

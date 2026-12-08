@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 830" width="600" height="830" role="img" aria-labelledby="t d">
+  <title id="t">Types of neurons</title>
+  <desc id="d">Four neuron types. Multipolar: a cell body with many dendrites and one myelinated axon ending in terminals. Unipolar: a cell body with a single process that branches. Bipolar: one dendrite on one side of the cell body and one axon on the other. Pseudounipolar: a single short stalk that splits in two, one branch coming from the skin and one going to the spinal cord.</desc>
+  <defs>
+    <style>
+      .bg { fill: #0d0d15; }
+      .div { stroke: #a593ff; stroke-opacity: 0.18; stroke-width: 1.5; }
+      .title { font: 700 28px Arial, Helvetica, sans-serif; fill: #f2f2f7; letter-spacing: 3px; }
+      .name { font: 700 27px Arial, Helvetica, sans-serif; fill: #c4ff4d; }
+      .lab { font: 22px Arial, Helvetica, sans-serif; fill: #f2f2f7; }
+      .hint { font: italic 19px Arial, Helvetica, sans-serif; fill: #b8b8cc; }
+      .lead { stroke: #8a8aa3; stroke-width: 1.5; fill: none; }
+      .main { stroke: #a593ff; stroke-width: 5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .br { stroke: #a593ff; stroke-width: 3.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .soma { fill: #a593ff; }
+      .nuc { fill: #0d0d15; }
+      .nucleolus { fill: #c4ff4d; }
+      .my { fill: #c4ff4d; }
+      .knob { fill: #a593ff; }
+    </style>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="600" height="830"/>
+  <text class="title" x="300" y="44" text-anchor="middle">TYPES OF NEURONS</text>
+  <line class="div" x1="300" y1="70" x2="300" y2="815"/>
+  <line class="div" x1="15" y1="446" x2="585" y2="446"/>
+
+  <!-- Multipolar -->
+  <g>
+    <path class="br" d="M92,150 Q72,133 60,115 M68,125 Q56,127 46,123 M60,115 Q56,103 58,93 M60,115 Q48,109 40,105"/>
+    <path class="br" d="M110,139 Q108,115 112,99 M111,113 Q100,105 94,95 M112,99 Q120,89 128,85 M112,99 Q108,89 106,81"/>
+    <path class="br" d="M128,150 Q148,133 160,117 M152,125 Q164,127 174,123 M160,117 Q164,105 162,95 M160,117 Q172,111 180,107"/>
+    <path class="br" d="M86,173 Q66,180 52,175 M64,178 Q56,189 50,197"/>
+    <path class="br" d="M134,173 Q154,180 168,175 M156,178 Q164,189 170,197"/>
+    <path class="main" d="M110,188 L110,372"/>
+    <path class="soma" d="M100,185 Q110,203 120,185 Z"/>
+    <circle class="soma" cx="110" cy="165" r="26"/>
+    <circle class="nuc" cx="110" cy="165" r="9"/>
+    <circle class="nucleolus" cx="112" cy="163" r="3.5"/>
+    <rect class="my" x="103" y="208" width="14" height="26" rx="6"/>
+    <rect class="my" x="103" y="240" width="14" height="26" rx="6"/>
+    <rect class="my" x="103" y="272" width="14" height="26" rx="6"/>
+    <rect class="my" x="103" y="304" width="14" height="26" rx="6"/>
+    <rect class="my" x="103" y="336" width="14" height="26" rx="6"/>
+    <path class="br" d="M110,372 Q100,384 88,392 M110,372 Q110,386 110,398 M110,372 Q120,384 132,392"/>
+    <circle class="knob" cx="88" cy="392" r="4.5"/>
+    <circle class="knob" cx="110" cy="398" r="4.5"/>
+    <circle class="knob" cx="132" cy="392" r="4.5"/>
+
+    <path class="lead" d="M188,106 L170,110"/>
+    <text class="lab" x="192" y="112">Dendrites</text>
+    <path class="lead" d="M188,165 L140,165"/>
+    <text class="lab" x="192" y="171">Soma</text>
+    <path class="lead" d="M188,253 L121,253"/>
+    <text class="lab" x="192" y="259">Myelin</text>
+    <path class="lead" d="M188,315 L114,301"/>
+    <text class="lab" x="192" y="321">Axon</text>
+    <path class="lead" d="M188,392 L138,392"/>
+    <text class="lab" x="192" y="398">Terminals</text>
+
+    <text class="name" x="150" y="432" text-anchor="middle">Multipolar</text>
+  </g>
+
+  <!-- Unipolar -->
+  <g>
+    <path class="main" d="M450,176 L450,372"/>
+    <circle class="soma" cx="450" cy="150" r="26"/>
+    <circle class="nuc" cx="450" cy="150" r="9"/>
+    <circle class="nucleolus" cx="452" cy="148" r="3.5"/>
+    <path class="br" d="M450,212 Q430,205 418,192 M424,199 Q414,202 406,198 M450,212 Q470,205 482,192 M476,199 Q486,202 494,198"/>
+    <rect class="my" x="443" y="240" width="14" height="26" rx="6"/>
+    <rect class="my" x="443" y="272" width="14" height="26" rx="6"/>
+    <rect class="my" x="443" y="304" width="14" height="26" rx="6"/>
+    <rect class="my" x="443" y="336" width="14" height="26" rx="6"/>
+    <path class="br" d="M450,372 Q440,384 428,392 M450,372 Q450,386 450,398 M450,372 Q460,384 472,392"/>
+    <circle class="knob" cx="428" cy="392" r="4.5"/>
+    <circle class="knob" cx="450" cy="398" r="4.5"/>
+    <circle class="knob" cx="472" cy="392" r="4.5"/>
+    <text class="hint" x="484" y="124">one process</text>
+
+    <text class="name" x="450" y="432" text-anchor="middle">Unipolar</text>
+  </g>
+
+  <!-- Bipolar -->
+  <g>
+    <path class="br" d="M150,500 Q138,488 130,476 M150,500 Q150,486 150,472 M150,500 Q162,488 170,476"/>
+    <path class="main" d="M150,500 L150,760"/>
+    <ellipse class="soma" cx="150" cy="610" rx="22" ry="30"/>
+    <circle class="nuc" cx="150" cy="610" r="9"/>
+    <circle class="nucleolus" cx="152" cy="608" r="3.5"/>
+    <rect class="my" x="143" y="656" width="14" height="26" rx="6"/>
+    <rect class="my" x="143" y="688" width="14" height="26" rx="6"/>
+    <rect class="my" x="143" y="720" width="14" height="26" rx="6"/>
+    <path class="br" d="M150,760 Q140,772 128,780 M150,760 Q150,774 150,786 M150,760 Q160,772 172,780"/>
+    <circle class="knob" cx="128" cy="780" r="4.5"/>
+    <circle class="knob" cx="150" cy="786" r="4.5"/>
+    <circle class="knob" cx="172" cy="780" r="4.5"/>
+    <text class="hint" x="182" y="530">dendrite</text>
+    <text class="hint" x="182" y="706">axon</text>
+
+    <text class="name" x="150" y="818" text-anchor="middle">Bipolar</text>
+  </g>
+
+  <!-- Pseudounipolar -->
+  <g>
+    <path class="br" d="M470,480 Q458,468 450,456 M470,480 Q470,466 470,452 M470,480 Q482,468 490,456"/>
+    <path class="main" d="M470,480 L470,760"/>
+    <path class="main" d="M420,615 L470,615"/>
+    <circle class="soma" cx="395" cy="615" r="26"/>
+    <circle class="nuc" cx="395" cy="615" r="9"/>
+    <circle class="nucleolus" cx="397" cy="613" r="3.5"/>
+    <rect class="my" x="463" y="500" width="14" height="26" rx="6"/>
+    <rect class="my" x="463" y="532" width="14" height="26" rx="6"/>
+    <rect class="my" x="463" y="564" width="14" height="26" rx="6"/>
+    <rect class="my" x="463" y="640" width="14" height="26" rx="6"/>
+    <rect class="my" x="463" y="672" width="14" height="26" rx="6"/>
+    <rect class="my" x="463" y="704" width="14" height="26" rx="6"/>
+    <path class="br" d="M470,760 Q460,772 448,780 M470,760 Q470,774 470,786 M470,760 Q480,772 492,780"/>
+    <circle class="knob" cx="448" cy="780" r="4.5"/>
+    <circle class="knob" cx="470" cy="786" r="4.5"/>
+    <circle class="knob" cx="492" cy="780" r="4.5"/>
+    <text class="hint" x="440" y="466" text-anchor="end">from the skin</text>
+    <text class="hint" x="440" y="790" text-anchor="end">to spinal cord</text>
+
+    <text class="name" x="450" y="818" text-anchor="middle">Pseudounipolar</text>
+  </g>
+</svg>

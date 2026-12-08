@@ -15,8 +15,10 @@
         return node;
     }
 
+    // True only for a line that is one bracketed group, like "(Chorus)".
+    // "(Count!) movin' on (Sort!)" is a normal sung line.
     function isBracketed(line) {
-        return /^\(.*\)$/.test(line);
+        return /^\([^()]*\)$/.test(line);
     }
 
     // ---------- Lyrics ----------
@@ -51,9 +53,10 @@
             article.appendChild(head);
             if (song.note) article.appendChild(el("p", "song-note", song.note));
 
-            // Optional background story, folded away behind a Context button
+            // Optional background story and pictures, folded away behind a Context button
             var story = String(song.story || "").trim();
-            if (story) {
+            var images = Array.isArray(song.images) ? song.images.filter(function (im) { return im && im.src; }) : [];
+            if (story || images.length) {
                 var details = el("details", "context");
                 var summary = el("summary");
                 summary.appendChild(el("span", "context-icon", "i"));
@@ -63,6 +66,21 @@
                 story.split(/\n\s*\n/).forEach(function (para) {
                     var text = para.split("\n").map(function (l) { return l.trim(); }).join(" ").trim();
                     if (text) body.appendChild(el("p", "", text));
+                });
+                images.forEach(function (im) {
+                    var fig = el("figure", "context-figure");
+                    var link = el("a");
+                    link.href = im.src;
+                    link.target = "_blank";
+                    link.rel = "noopener";
+                    var img = el("img");
+                    img.src = im.src;
+                    img.alt = im.alt || im.caption || "";
+                    img.loading = "lazy";
+                    link.appendChild(img);
+                    fig.appendChild(link);
+                    if (im.caption) fig.appendChild(el("figcaption", "", im.caption));
+                    body.appendChild(fig);
                 });
                 details.appendChild(body);
                 article.appendChild(details);

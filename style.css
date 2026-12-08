@@ -278,6 +278,23 @@ main { max-width: 48rem; margin: 0 auto; padding: 0 1.25rem; }
 }
 .context-body p { margin: 0 0 0.75rem; }
 .context-body p:last-child { margin-bottom: 0; }
+.context-figure { margin: 0 0 1rem; }
+.context-figure:last-child { margin-bottom: 0; }
+.context-body p + .context-figure { margin-top: 1rem; }
+.context-figure a { display: block; }
+.context-figure img {
+    display: block;
+    width: 100%;
+    height: auto;
+    background: #fff;
+    border-radius: 6px;
+}
+.context-figure figcaption {
+    margin-top: 0.45rem;
+    font-size: 0.85rem;
+    color: var(--muted);
+    line-height: 1.45;
+}
 @media (prefers-reduced-motion: reduce) {
     .context-body { animation: none; }
 }
