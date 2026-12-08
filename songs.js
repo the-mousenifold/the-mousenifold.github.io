@@ -10,6 +10,7 @@
 //   note    optional one liner under the title, for example "to the tune of ...". Leave "" if not needed.
 //   story   optional background story. It is hidden behind a "Context" button
 //           under the title. Leave an empty line between paragraphs.
+//           To add a clickable link: [the words to click](https://the-web-address)
 //   images  optional pictures shown in the Context panel, under the story.
 //           Put the picture files in the images folder and list them like:
 //             images: [
@@ -399,14 +400,52 @@ Encoding memory
 `,
   },
   {
-    title: "Song six",
-    note: "",
+    title: "All You Need Is Attention",
+    note: "To the tune of All You Need Is Love by The Beatles",
     story: `
-The background story for this song goes here.
+See? I told you 3 songs ago that attention was coming back. It is so important it is literally all you need. Forget grokking for now (should be easy with all the misfolding).
+
+If you have NEVER read or heard of [this paper](https://papers.nips.cc/paper_files/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf), have you been living under a rock?
 `,
+    images: [
+      {
+        src: "images/transformer.webp",
+        caption: "The Transformer from Attention Is All You Need (Vaswani et al., 2017): an encoder and a decoder built from attention layers, with no recurrence and no convolutions.",
+      },
+    ],
     lyrics: `
-(Verse 1)
-Paste the lyrics here
+[Intro: everyone, sing along]
+AAAAAAATTEEEENTIOOOOON
+
+[Verse 1]
+there's nothing RNNs can do at once
+there's nothing they can read before its turn
+there's nothing they can do but wait for all the words before
+it's limiting
+
+[Verse 2]
+there's nothing CNNs can see that's far
+there's nothing in their layers reach beyond ...
+there's nothing they can do but stack more layers to connect
+it's limiting
+
+[Chorus]
+all you need is attention,
+all you need is attention,
+all you need is attention, attention,
+attention is all you need
+
+[Verse 3]
+now nothing's out of reach for any word
+now nothing's in the text too far to see
+now nothing they must wait for, every word attends to all
+it's easy
+
+[Chorus]
+all you need is attention,
+all you need is attention,
+all you need is attention, attention,
+attention is all you need
 `,
   },
 ];

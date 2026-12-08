@@ -17,6 +17,25 @@
 
     // True only for a line that is one bracketed group, like "(Chorus)" or "[Chorus]".
     // "(Count!) movin' on (Sort!)" is a normal sung line.
+    // Builds a paragraph from text, turning [link text](https://...) into a
+    // clickable link that opens in a new tab. Everything else stays plain text.
+    function paragraphWithLinks(text) {
+        var p = el("p");
+        var pattern = /\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g;
+        var last = 0, match;
+        while ((match = pattern.exec(text)) !== null) {
+            if (match.index > last) p.appendChild(document.createTextNode(text.slice(last, match.index)));
+            var a = el("a", "", match[1]);
+            a.href = match[2];
+            a.target = "_blank";
+            a.rel = "noopener";
+            p.appendChild(a);
+            last = pattern.lastIndex;
+        }
+        if (last < text.length) p.appendChild(document.createTextNode(text.slice(last)));
+        return p;
+    }
+
     function isBracketed(line) {
         return /^(\([^()]*\)|\[[^\[\]]*\])$/.test(line);
     }
@@ -65,7 +84,7 @@
                 var body = el("div", "context-body");
                 story.split(/\n\s*\n/).forEach(function (para) {
                     var text = para.split("\n").map(function (l) { return l.trim(); }).join(" ").trim();
-                    if (text) body.appendChild(el("p", "", text));
+                    if (text) body.appendChild(paragraphWithLinks(text));
                 });
                 images.forEach(function (im) {
                     var fig = el("figure", "context-figure");

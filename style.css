@@ -278,6 +278,13 @@ main { max-width: 48rem; margin: 0 auto; padding: 0 1.25rem; }
 }
 .context-body p { margin: 0 0 0.75rem; }
 .context-body p:last-child { margin-bottom: 0; }
+.context-body a {
+    color: var(--lime);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    text-decoration-thickness: 1px;
+}
+.context-body a:hover { color: #ffffff; }
 .context-figure { margin: 0 0 1rem; }
 .context-figure:last-child { margin-bottom: 0; }
 .context-body p + .context-figure { margin-top: 1rem; }

@@ -29,7 +29,7 @@ Chorus line
 ```
 
 * `note` is an optional one liner under the title, like "to the tune of ...". Leave it as `""` if not needed.
-* `story` is optional. Leave it empty (two backticks with nothing between) and it is skipped.
+* `story` is optional. Leave it empty (two backticks with nothing between) and it is skipped. For a clickable link, write `[the words to click](https://the-web-address)`.
 * `images` is optional: pictures shown in the Context panel under the story. Upload the picture into the `images` folder, then list it as `images: [ { src: "images/picture.jpg", caption: "What it shows" } ],`. Tapping a picture opens it full size.
 * A song with no story and no images gets no Context button.
 * Leave an empty line between verses and choruses.
